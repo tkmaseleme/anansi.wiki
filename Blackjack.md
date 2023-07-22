@@ -44,3 +44,11 @@ Blackjack is a popular casino card game where the goal is to have a hand value h
 * The game saves the player's data (name and money) to a file named "{name}_data.json".
 * If the player's data file exists, the game will load the player's money from the file at the start.
 * When the game ends or when the player chooses to quit, the player's money is saved back to the data file.
+
+## Game Controls
+
+During the player's turn, the game will prompt you with choices:
+
+* "h" - Hit: Draw another card to add to your hand.
+* "s" - Stand: Keep your current hand and end your turn.
+
