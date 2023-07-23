@@ -6,6 +6,6 @@ I will also be using this repository to add new projects as I learn more scripti
 
 ![](https://media.tenor.com/9bbQZG01i40AAAAC/cook-breaking-bad.gif)
 
-The most exciting part of the project is the first that it is a pip package stored on github, which was a fun experiment to include for this, and I also included a CI/CD pipeline
+The most exciting part of the project is the first that it is a pip package stored on Github, which was a fun experiment to include for this, and I also included a CI/CD pipeline
 
 
